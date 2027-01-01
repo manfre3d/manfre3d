@@ -1,81 +1,38 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%"/>
+<a href="https://manfredipiraino.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.webp">
+    <img width="100%" alt="Manfredi Piraino, drawn as a comic character, sitting on a steel beam above Rome" src="assets/banner-day.webp">
+  </picture>
+</a>
 
-<h1 align="center">Hi, I'm Manfredi 👋</h1>
+# Full Stack Software Engineer
 
-<p align="center">
-  <strong>Software Engineer</strong> &nbsp;·&nbsp; Full Stack &nbsp;·&nbsp; Enterprise Systems &nbsp;·&nbsp; Microservices
-</p>
+I build enterprise software with **Angular, TypeScript, Java and Spring Boot** for telecommunications, aerospace, insurance and banking, with 4+ years of experience as a consultant, now at **Nova Reply**. In my side projects I build AI agents and LLM apps, each with a live demo.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/manfredi-piraino/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:manfredipiraino@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://manfre3d.github.io/naw">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+**[Portfolio](https://manfredipiraino.com)** · **[LinkedIn](https://www.linkedin.com/in/manfredi-piraino/)** · **[Email](mailto:manfredipiraino@gmail.com)** · Rome, Italy
 
----
+## Selected projects
 
-## About Me
+| [Double-O Agent](https://github.com/manfre3d/double-o-agent) | [Viva Voce](https://github.com/manfre3d/py-tts) | [Portfolio](https://github.com/manfre3d/naw) |
+|---|---|---|
+| [![Double-O Agent dashboard](assets/projects/double-o-agent.webp)](https://double-o-agent.onrender.com) | [![Viva Voce: a document engraved on a record](assets/projects/viva-voce.webp)](https://py-tts.onrender.com) | [![Portfolio skills page at night: pick a technology and the work that used it lights up](assets/projects/portfolio.webp)](https://manfredipiraino.com) |
+| An AI agent that finds duplicate invoices, reads the PDFs and streams every move to a dashboard. Includes a 7-case eval set that also checks for false positives. | Turns PDF, DOCX and TXT files into speech you can follow word by word on a record. | A comic-book site with a live 3D scene in raw WebGL2, no 3D library. |
+| Angular · NestJS · PostgreSQL · OpenAI | Python · Flask · SSE · JavaScript | Angular 22 · TypeScript · WebGL2 |
+| [Demo](https://double-o-agent.onrender.com) · [Code](https://github.com/manfre3d/double-o-agent) | [Demo](https://py-tts.onrender.com) · [Code](https://github.com/manfre3d/py-tts) | [Site](https://manfredipiraino.com) · [Code](https://github.com/manfre3d/naw) |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-portrait-dark.svg">
-  <img align="right" width="220" alt="ASCII portrait of Manfredi" src="assets/ascii-portrait-light.svg">
-</picture>
+<sub>The Double-O Agent and Viva Voce demos run on free hosting: the first load can take up to a minute.</sub>
 
-Software Engineer with 4+ years of experience in enterprise environments across **aerospace**, **fintech**, and **insurance** domains. Currently a Consultant Software Engineer at **Blue Reply**, contributing to aeronautical systems at **Avio Aero**.
+## Experience
 
-- Working across the full stack with **Angular**, **Spring Boot**, and **TypeScript**
-- Experience with **microservices architecture**, REST APIs, and enterprise integration patterns
-- Currently expanding into **AI tooling** and its practical applications in software development
-- BSc in Computer Science *(109/110)* · MSc in Computer Security Engineering *(110/110 cum laude)*
+- **Telco**, mobile networks: full stack application that calculates antennas' electromagnetic fields and how much power fits within the legal limits. *Python, Flask, GCP*
+- **Avio Aero**, aerospace: from monolith to microservices, Angular and Spring Boot upgrades, new features. *Java, Spring Boot, Angular, Oracle*
+- **Reale Mutua**, insurance: life insurance features for its agents, with screens built from JSON by a generator I designed. *Java, Spring Boot, Angular, Azure*
+- **BPER Banca**, banking: services linking the bank's core systems, with on-call support. *Java, Apache Camel, Kafka, OpenShift*
 
----
+More clients and details on [my portfolio](https://manfredipiraino.com/#experience).
 
-## Tech Stack
+## Stack and education
 
-**Languages**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,java,py,cs,js" />
-</p>
-
-**Frontend**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,vue,html,css,sass" />
-</p>
-
-**Backend & Frameworks**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,dotnet,flask,express" />
-</p>
-
-**Databases**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,cassandra" />
-</p>
-
-**DevOps & Cloud**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,aws,git" />
-</p>
-
-**Also worked with in professional environments:** Apache Kafka · Apache Camel · Jenkins · OpenShift · Oracle · SQL Server · Kibana · Dynatrace · Splunk · OpenAI API
-
----
-
-## Connect
-
-- 📧 [manfredipiraino@gmail.com](mailto:manfredipiraino@gmail.com)
-- 💼 [linkedin.com/in/manfredi-piraino](https://www.linkedin.com/in/manfredi-piraino/)
-- 🌐 [manfre3d.github.io/naw](https://manfre3d.github.io/naw)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer" width="100%"/>
+**Work:** Angular, TypeScript, Java, Spring Boot, Python, Kafka, Apache Camel, Oracle, Docker, OpenShift, AWS, Azure, GCP<br>
+**AI side projects:** agents with tool calling, evals, OpenAI, Google Gemini, NestJS, PostgreSQL<br>
+**Education:** BSc in Computer Science (109/110), MSc in Safety Engineering (110/110 cum laude)
